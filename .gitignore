@@ -3,4 +3,9 @@
 
 # Npm
 node_modules
+
+# Build output
+uuid4Binary.js
+uuid7Binary.js
+uuid7Text.js
 uuid2binaryGenerator.js

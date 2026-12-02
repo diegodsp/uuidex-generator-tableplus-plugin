@@ -1,0 +1,32 @@
+{
+    "name": "UUIDEx Generator",
+    "identifier": "com.tableplus.TablePlus.UUIDExGenerator",
+    "version": "1.2",
+    "detail": "This plugin helps you generate UUID (v4 and v7) in binary (MySQL) and text (PostgreSQL) formats",
+    "author": "@diegodsp for TablePlus",
+    "authorEmail": "diegodsp@gmail.com",
+    "scripts": [
+        {
+            "location": "data",
+            "type": "separator"
+        },
+        {
+            "location": "data",
+            "type": "action",
+            "script": "uuid4Binary.js",
+            "name": "Generate UUID4 Binary (MySQL)"
+        },
+        {
+            "location": "data",
+            "type": "action",
+            "script": "uuid7Binary.js",
+            "name": "Generate UUIDv7 Binary (MySQL)"
+        },
+        {
+            "location": "data",
+            "type": "action",
+            "script": "uuid7Text.js",
+            "name": "Generate UUIDv7 (PostgreSQL)"
+        }
+    ]
+}

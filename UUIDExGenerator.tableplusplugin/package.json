@@ -1,5 +1,5 @@
 {
-    "name": "com.tableplus.TablePlus.UUID2BinaryGenerator",
+    "name": "com.tableplus.TablePlus.UUIDExGenerator",
     "version": "1.0.0",
     "description": "This plugin helps you generate UUID",
     "main": "main.js",
@@ -14,7 +14,7 @@
         "webpack-cli": "^3.3.10"
     },
     "scripts": {
-        "build": "webpack"
+        "build": "NODE_OPTIONS=--openssl-legacy-provider webpack"
     },
     "keywords": [],
     "author": "https://tableplus.com",

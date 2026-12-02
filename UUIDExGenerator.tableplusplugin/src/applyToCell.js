@@ -1,7 +1,7 @@
 'use strict';
 
-var onRun = function (context) {
-    // Get all the items
+// Grava o valor na célula clicada e manda pra fila de update do TablePlus.
+var applyToCell = function (context, value) {
     var row = context.clickedRow();
     var col = context.clickedColumn();
     var item = context.currentItem();
@@ -11,12 +11,7 @@ var onRun = function (context) {
         return;
     }
 
-    // generate uuid
-    var uuid = "x'" + ('xxxxxxxxxxxx4xxxyxxxxxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
-        var r = Math.random() * 16 | 0, v = c == 'x' ? r : (r & 0x3 | 0x8);
-        return v.toString(16).toUpperCase();
-    })) + "'";
-    if (uuid == null) {
+    if (value == null) {
         context.alert('Error', 'Could not generate UUID');
         return;
     }
@@ -25,7 +20,7 @@ var onRun = function (context) {
     row.setConstant(col.name, '');
 
     // Update row value
-    row.update(col.name, uuid);
+    row.update(col.name, value);
 
     // Add to update queue
     item.addUpdate(row);
@@ -34,4 +29,4 @@ var onRun = function (context) {
     context.update();
 };
 
-global.onRun = onRun;
+module.exports = applyToCell;
