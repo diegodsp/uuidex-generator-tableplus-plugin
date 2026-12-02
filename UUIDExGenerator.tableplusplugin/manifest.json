@@ -1,7 +1,7 @@
 {
     "name": "UUIDEx Generator",
     "identifier": "com.tableplus.TablePlus.UUIDExGenerator",
-    "version": "1.2",
+    "version": "1.3",
     "detail": "This plugin helps you generate UUID (v4 and v7) in binary (MySQL) and text (PostgreSQL) formats",
     "author": "@diegodsp for TablePlus",
     "authorEmail": "diegodsp@gmail.com",
@@ -13,20 +13,52 @@
         {
             "location": "data",
             "type": "action",
-            "script": "uuid4Binary.js",
+            "script": "uuidEx.js",
+            "handler": "v4BinaryCell",
             "name": "Generate UUID4 Binary (MySQL)"
         },
         {
             "location": "data",
             "type": "action",
-            "script": "uuid7Binary.js",
+            "script": "uuidEx.js",
+            "handler": "v7BinaryCell",
             "name": "Generate UUIDv7 Binary (MySQL)"
         },
         {
             "location": "data",
             "type": "action",
-            "script": "uuid7Text.js",
+            "script": "uuidEx.js",
+            "handler": "v7TextCell",
             "name": "Generate UUIDv7 (PostgreSQL)"
+        },
+        {
+            "location": "main",
+            "type": "action",
+            "shortcut": "control+u",
+            "script": "uuidEx.js",
+            "handler": "v7Editor",
+            "name": "Insert UUIDv7"
+        },
+        {
+            "location": "main",
+            "type": "action",
+            "script": "uuidEx.js",
+            "handler": "v7BinaryEditor",
+            "name": "Insert UUIDv7 Binary (MySQL)"
+        },
+        {
+            "location": "main",
+            "type": "action",
+            "script": "uuidEx.js",
+            "handler": "v7TextEditor",
+            "name": "Insert UUIDv7 (PostgreSQL)"
+        },
+        {
+            "location": "main",
+            "type": "action",
+            "script": "uuidEx.js",
+            "handler": "v4BinaryEditor",
+            "name": "Insert UUID4 Binary (MySQL)"
         }
     ]
 }

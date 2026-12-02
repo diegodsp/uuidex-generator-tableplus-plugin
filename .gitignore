@@ -5,6 +5,7 @@
 node_modules
 
 # Build output
+uuidEx.js
 uuid4Binary.js
 uuid7Binary.js
 uuid7Text.js
